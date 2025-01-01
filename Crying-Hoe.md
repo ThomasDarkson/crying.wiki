@@ -1,4 +1,4 @@
-Crying hoes are tools used to break plant-based blocks such as hay bales quicker and are also used to till dirt into farmland.
+Crying hoes (![image](https://github.com/user-attachments/assets/51386282-07fb-43db-9a89-1e291b65a37e)) are tools used to break plant-based blocks such as hay bales quicker and are also used to till dirt into farmland.
 
 |   Values   | **Crying Hoe**
 |----------------------|----------------| 
