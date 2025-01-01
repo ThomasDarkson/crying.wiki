@@ -1,4 +1,4 @@
-Crying helmet (![image](https://github.com/user-attachments/assets/34467066-bbcc-4f23-9611-05c4074faf1d)) is the strongest tier of helmet available.
+Crying boots (![image](https://github.com/user-attachments/assets/202f5996-85e6-4702-aefa-f895bceea609)) is the strongest tier of boots available.
 
 |   Values   | **Crying Boots**
 |----------------------|----------------| 
