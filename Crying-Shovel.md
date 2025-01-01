@@ -1,4 +1,4 @@
-A netherite shovel (![image](https://github.com/user-attachments/assets/a5a35db8-9ab2-4608-9cc2-2c2e103e47d8))
+A crying shovel (![image](https://github.com/user-attachments/assets/a5a35db8-9ab2-4608-9cc2-2c2e103e47d8))
  has a of 5 and the highest durability of any shovel.
 
 |   Values   | **Crying Shovel**
