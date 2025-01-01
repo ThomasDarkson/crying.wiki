@@ -1,0 +1,1 @@
+Crying Residue is an item obtained from Crying Ore, it can be used to craft a **Crying Ingot** with Netherite Ingots and one Crying Obsidian.
