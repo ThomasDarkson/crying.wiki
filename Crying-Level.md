@@ -6,13 +6,13 @@ For example if a player is wearing full set crying armor, their maximum crying l
 
 The crying level is shown with a bar that shows the current level and the max level.
 ### Player wearing 1 crying armor
-![image](https://github.com/user-attachments/assets/8c89eb19-1e02-45b5-80a1-5c8760e0593e)
+![image](https://github.com/user-attachments/assets/67f7423a-5ff9-4fde-bc15-a8149609fe80)
 
 ### Player wearing 2 crying armors
 ![image](https://github.com/user-attachments/assets/cb494e99-6b4a-44e1-aab1-88e9b98a02d2)
 
 ### Player wearing 3 crying armors
-![image](https://github.com/user-attachments/assets/e25a62ac-61f8-45ea-97ca-745e6f3de912)
+![image](https://github.com/user-attachments/assets/7e3f7835-83b0-49df-90e0-1091972193a4)
 
 ### Player wearing 4 crying armors
 ![image](https://github.com/user-attachments/assets/6a85e133-e345-49a1-a2f7-e9bf0b1e0f4c)
@@ -20,7 +20,7 @@ The crying level is shown with a bar that shows the current level and the max le
 ***
 
 The effectiveness of the Crier effect is calculated with `Crying Level ÷ Max Crying Level`.
-Any damage from any hostile mob will drain the levels, draining **1** level every **5** damage taken.
+Any damage from any hostile mob will drain the levels, draining **1** level every **4** damage taken.
 
 If the level hits zero, the Crier effect will be inactive. Bar will always go into regeneration process after the Crying Level hits zero, and will regenerate to full.
 
@@ -31,7 +31,7 @@ If the level hits zero, the Crier effect will be inactive. Bar will always go in
 
 If the player is sprinting, the regeneration process will take one second slower.
 
-The regeneration process will be aborted if the player takes damage from any hostile mob. Fall damage, fire, drowning and freezing doesn't count and therefore will not abort the regeneration process and will not drain any Crying Level.
+The regeneration process will be aborted if the player takes damage from any hostile mob. Fall damage, fire, drowning and freezing doesn't count and therefore will not abort the regeneration process and will not drain any Crying Level. Also any damage from a neutral mob that turned hostile also will not abort the process and won't drain any Crying Level.
 
 Killing a hostile mob will regenerate **1** Crying Level and will restart the regeneration process if it's been aborted.
 
