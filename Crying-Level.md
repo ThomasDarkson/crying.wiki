@@ -1,4 +1,4 @@
-Crying Level is a player-specific feature that regulates how active the [Crier](https://github.com/TahirToprakKarabekiroglu/crying/wiki/Crier) effect on the player is. 
+Crying Level is a player-specific feature that regulates how active the [Crier](https://github.com/TahirToprakKarabekiroglu/crying/wiki/Crier) effect on a player is. 
 If a player is wearing not wearing any Crying armor, this feature is inactive until the player wears any Crying armor.
 
 Amount of crying levels on a player depends on their worn crying armor count. For every one crying armor, their maximum crying level increases by 5. 
@@ -31,7 +31,7 @@ If the level hits zero, the Crier effect will be inactive. Bar will always go in
 
 If the player is sprinting, the regeneration process will take one second slower.
 
-The regeneration process will be aborted if the player takes damage from any hostile mob.
+The regeneration process will be aborted if the player takes damage from any hostile mob. For every 5 damage taken, 1 Crying Level is reduced.
 
 Killing a hostile mob will regenerate **1** Crying Level and will restart the regeneration process if it's been aborted.
 
