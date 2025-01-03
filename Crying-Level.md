@@ -31,7 +31,7 @@ If the level hits zero, the Crier effect will be inactive. Bar will always go in
 
 If the player is sprinting, the regeneration process will take one second slower.
 
-The regeneration process will be aborted if the player takes damage from any hostile mob. For every 5 damage taken, 1 Crying Level is reduced.
+The regeneration process will be aborted if the player takes damage from any hostile mob. Fall damage, fire, drowning and freezing doesn't count and therefore will not abort the regeneration process and will not drain any Crying Level.
 
 Killing a hostile mob will regenerate **1** Crying Level and will restart the regeneration process if it's been aborted.
 
